@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vehicle Service Booking</title>
+</head>
+<body>
+
+<h2>Book Vehicle Service</h2>
+
+<form action="/book" method="POST">
+    <input type="text" name="name" placeholder="Your Name"><br>
+    <input type="text" name="vehicle" placeholder="Vehicle Number"><br>
+
+    <select name="service">
+        <option>Oil Change</option>
+        <option>General Service</option>
+        <option>Repair</option>
+    </select><br>
+
+    <input type="date" name="date"><br>
+
+    <button type="submit">Book Now</button>
+</form>
+
+</body>
+</html>
